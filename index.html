@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#10121b" />
   <title>ACL WORX — VB Studio Developer</title>
+  <script>
+    try {
+      if (localStorage.getItem("aclworx-development-disclaimer-accepted") !== "true") {
+        window.location.replace("disclaimer.html");
+      }
+    } catch (error) {
+      window.location.replace("disclaimer.html?storage=unavailable");
+    }
+  </script>
   <style>
     :root {
       color-scheme: dark;
